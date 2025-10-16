@@ -111,9 +111,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+**Burak Aktaş**
+- GitHub: https://github.com/imburaktas
+- LinkedIn: https://www.linkedin.com/in/burak-akta%C5%9F-63359326b/
 
 ## 🙏 Acknowledgments
 
@@ -125,5 +125,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 For questions or feedback, please open an issue or contact me directly.
 
 ---
-
-⭐ If you found this project helpful, please give it a star!
